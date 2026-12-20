@@ -579,3 +579,62 @@ button {
         width: 100%;
     }
 }
+
+/* MINI PROJECT 3 */
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    flex: 0 0 calc(25% - 15px);
+    min-width: 0;
+}
+
+.image img {
+    width: 75%;
+    height: 75%;
+    object-fit: contain;
+}
+
+.detail h3 {
+    min-height: 45px;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.category {
+    text-transform: capitalize;
+}
+
+#status {
+    text-align: center;
+    color: #91A5BA;
+    margin-bottom: 20px;
+}
+
+#status:empty {
+    display: none;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+@media (max-width: 1200px) {
+    .card {
+        flex: 0 0 calc(50% - 10px);
+    }
+}
+
+@media (max-width: 650px) {
+    .card {
+        flex: 0 0 100%;
+    }
+}
